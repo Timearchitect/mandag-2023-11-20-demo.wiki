@@ -9,6 +9,11 @@
 3. sdfsdfsdf
 
 [link](https://github.com/Timearchitect/mandag-2023-11-20-demo/wiki/_new)
-```
-let y = 43565
+```java
+int foo = 52;
+
+foo += 5;
+
+system.out.println(foo);
+
 ```
